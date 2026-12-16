@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Julkort</title>
+    <style>
+      h1 {
+        font-family: "Mountains of Christmas", cursive;
+        font-size: 3rem;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      canvas {
+        border: 10px solid black;
+      }
+      body {
+        background-color: rgb(255, 0, 0);
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&family=Clarity+City:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Mountains+of+Christmas:wght@400;700&family=Press+Start+2P&family=Redaction+35:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script src="Javascript.JS"></script>
+    <link rel="icon" type="image/x-icon" href="Images/namnlos-design-3-scaled.png">
+  </head>
+  <body>
+    <h1 style =" color: white;">Julkort</h1>
+    <canvas id="canvas" width="500" height="500"></canvas>
+    <script type="application/javascript">
+      function draw() {
+        const canvas = document.getElementById("canvas");
+        if (!canvas.getContext) return;
+
+        const ctx = canvas.getContext("2d");
+
+        ctx.fillStyle = "rgb(240, 248, 255)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.fillStyle = "white";
+        ctx.beginPath();
+        ctx.arc(70, 70, 18, 0, Math.PI * 2);
+        ctx.arc(110, 55, 24, 0, Math.PI * 2);
+        ctx.arc(155, 75, 20, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "rgb(190, 30, 45)";
+        ctx.beginPath();
+        ctx.moveTo(250, 85);
+        ctx.lineTo(375, 115);
+        ctx.quadraticCurveTo(320, 160, 250, 135);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = "white";
+        ctx.beginPath();
+        ctx.arc(375, 115, 22, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "rgb(255, 218, 185)";
+        ctx.beginPath();
+        ctx.arc(250, 175, 82, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "white";
+        ctx.beginPath();
+        ctx.arc(250, 225, 92, 0, Math.PI);
+        ctx.quadraticCurveTo(250, 335, 158, 260);
+        ctx.quadraticCurveTo(250, 305, 342, 260);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = "rgb(255, 240, 220)";
+        ctx.beginPath();
+        ctx.ellipse(250, 232, 28, 18, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "rgb(40, 40, 40)";
+        ctx.beginPath();
+        ctx.arc(218, 165, 7, 0, Math.PI * 2);
+        ctx.arc(282, 165, 7, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "rgb(255, 180, 150)";
+        ctx.beginPath();
+        ctx.ellipse(250, 200, 16, 12, 0, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.fillStyle = "white";
+        ctx.beginPath();
+        ctx.arc(250, 105, 72, Math.PI, Math.PI * 2);
+        ctx.lineTo(322, 105);
+        ctx.lineTo(178, 105);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = "rgb(190, 30, 45)";
+        ctx.fillRect(150, 300, 200, 145);
+
+        ctx.fillStyle = "white";
+        ctx.fillRect(235, 300, 30, 145);
+        ctx.fillRect(150, 355, 200, 28);
+
+        ctx.fillStyle = "rgb(60, 60, 60)";
+        ctx.fillRect(220, 350, 60, 38);
+        ctx.fillStyle = "rgb(255, 215, 0)";
+        ctx.fillRect(245, 356, 10, 26);
+
+        ctx.fillStyle = "white";
+        ctx.beginPath();
+        ctx.arc(250, 310, 92, Math.PI, Math.PI * 2);
+        ctx.lineTo(342, 310);
+        ctx.lineTo(158, 310);
+        ctx.closePath();
+        ctx.fill();
+        }
+    draw();
+    </script>
+  </body>
+</html>
